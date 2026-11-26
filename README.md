@@ -29,6 +29,7 @@ AI graduate from Egypt. I build things that work end to end, from the data to a 
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| [NLP-from-scratch](https://github.com/mostafaelesely/NLP-from-scratch) | 13 notebooks from Python to RAG: BPE, attention, GPT-2, BERT, LoRA, DPO, retrieval, with Arabic comments. | Python, TensorFlow/Keras, PyTorch (Hugging Face) |
 | [Historical-ChatBot](https://github.com/mostafaelesely/Historical-ChatBot) | Chatbot that answers as historical figures from structured JSON profiles, with audio replies. | Python, FastAPI, Streamlit, Transformers |
 | [Sentiment-Analysis](https://github.com/mostafaelesely/Sentiment-Analysis) | Classifies tweets into five emotion levels with a pre-trained BERT model. | Python, BERT |
 | [Retinal-Disease-Classification](https://github.com/mostafaelesely/Retinal-Disease-Classification-using-Transfer-Learning) | Retinal disease classification with VGG16, ResNet152V2, EfficientNetB7. | TensorFlow, transfer learning |

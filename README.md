@@ -43,13 +43,6 @@ AI graduate from Egypt. I build things that work end to end, from the data to a 
 - Studying and building NLP and LLM systems.
 - Working on a football player-analysis app.
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mostafaelesely&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mostafaelesely&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
-
 ## 📫 Find me
 
 [LinkedIn](https://www.linkedin.com/in/mostafa-elesely-4b86ab318/)
